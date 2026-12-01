@@ -75,7 +75,8 @@ Previously, participated in Department of Defense-sponsored AI internship, worki
 
 
 ### Let's Connect
-- **LinkedIn** → [Kevin Comaduran](https://www.linkedin.com/in/kevincomaduran/)  **Personal Portfolio** → [watchtheory.github.io](https://watchtheory.github.io/WatchTheory/)  
+- **LinkedIn** → [Kevin Comaduran](https://www.linkedin.com/in/kevincomaduran/) 
+- **Personal Portfolio** → [watchtheory.github.io](https://watchtheory.github.io/WatchTheory/)  
 
 
 ###  Featured Projects
